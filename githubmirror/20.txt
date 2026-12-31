@@ -29,7 +29,6 @@ hysteria2://1798449136@84.38.185.57:443?insecure=0&sni=us3.lumacache.com&obfs=sa
 hysteria2://1798670539:4d35323b-a292-4fc3-b61d-2d9dc5b51cfe:WdVMOpamm8prwVC8MYnyGOWJj7LqgMCb3YXiJovkixo@84.38.185.57:36115?security=tls&obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b&insecure=0&sni=kz2.lumacache.com#@monix_shop8
 hysteria2://1798670539@84.38.185.57:443?insecure=0&sni=kz2.lumacache.com&obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b#%40monix_shop8%20%F0%9F%87%B0%F0%9F%87%BF
 hysteria2://1798670539@84.38.185.57:443?insecure=0&sni=kz2.lumacache.com&obfs=salamander&obfs-password=aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b#
-hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@134.65.224.86:33000?sni=hy1.kipfel.dev#%40VPsave
 hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@134.65.224.86:33000?sni=hy1.kipfel.dev#@V2ray_Collector
 hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy1.kipfel.dev:33000#@V2ray_Collector
 hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy1.kipfel.dev:33000?insecure=0#@V2ray_Collector
@@ -43,8 +42,6 @@ hysteria2://549766c3-fa5f-471e-8031-ffc1f8d5064f@94.183.164.119:24433?security=t
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?insecure=0&alpn=h3&sni=dl.shayanshopsoftnew.ir&obfs=salamander&obfs-password=eqzkfwjlso4xl4dn#%20%E2%9A%9C%EF%B8%8FJoin%20-%3E%5BTelegram%3Atik7net_vp...
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&obfs=salamander&alpn=h3&obfs-password=eqzkfwjlso4xl4dn&insecure=0&sni=dl.shayanshopsoftnew.ir#
 hysteria2://55sr4jfcmwvaddh4@dl.shayanshopsoftnew.ir:27822?security=tls&obfs=salamander&alpn=h3&obfs-password=eqzkfwjlso4xl4dn&insecure=0&sni=dl.shayanshopsoftnew.ir#@meliproxyy
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295/?obfs=salamander&obfs-password=141bykif4148rtll&sni=31.76.27.151#%F0%9F%A5%B613@oneclickvpnkeys
-hysteria2://5wnfo81jw35128k0@31.76.27.151:48295/?obfs=salamander&obfs-password=141bykif4148rtll&sni=31.76.27.151#13@oneclickvpnkeys
 hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?insecure=0&sni=31.76.27.151&obfs=salamander&obfs-password=141bykif4148rtll#vpnbaz
 hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&obfs=salamander&obfs-password=141bykif4148rtll&insecure=0&sni=31.76.27.151#%40V2ray_Alpha%E2%9B%B2%201
 hysteria2://5wnfo81jw35128k0@31.76.27.151:48295?security=tls&obfs=salamander&obfs-password=141bykif4148rtll&insecure=0&sni=31.76.27.151#@V2ray_Alpha
@@ -90,22 +87,15 @@ hysteria2://NL2026hy@147.45.149.88:8443?security=tls&obfs=salamander&obfs-passwo
 hysteria2://NL2026hy@147.45.149.88:8443?security=tls&obfs=salamander&obfs-password=SalamanderNL2026&insecure=0&sni=nl.nobelchat.ru#vpnbaz
 hysteria2://NS7FURzCx_K7nfa50vG69q3qEUjgj5jy@143.246.139.172:7272?sni=italyannkkk.lahey.one#@V2ray_Collector
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#%F0%9F%87%B3%F0%9F%87%B1253837%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S...
-hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#%F0%9F%87%B3%F0%9F%87%B1253886%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me%2FLonUp_M
-hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#253837
 hysteria2://OD6gGbGU9a@195.133.24.124:443?sni=hys26.wba-pn.ru#
 hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443/?sni=de2.substituteme.space#@OutlineReleasedKey
 hysteria2://PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4@48.102.130.17:443?sni=de2.substituteme.space&insecure=0#@V2ray_Collector
 hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram%40vpnjey&insecure=0&sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-hysteria2://Telegram%3Avpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram%40vpnjey&insecure=0&sni=de2.jey.cc.cd#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-vless://fcdfed39-51aa-4bb5-beb7-61b0357e36b9@199.232.20.113:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&alpn=h2&fp=chrome&type=xhttp&sni=www.firefox.com&mode=auto&path=%2F%3FTelegram---EVAY_VPN---EVAY_VPN---EVAY_VPN---EVAY_VPN&security=tls&encryption=none&extra=%7B%22mode%22%3A%22auto%22%2C%22xPaddingBytes%22%3A%220-0%22%7D&insecure=0&host=fcdsxalkkkp.global.ssl.fastly.net&allowInsecure=0#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-vless://785f86f0-0de3-44cb-abc9-0450947214fe@199.232.237.79:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&encryption=mlkem768x25519plus.native.0rtt.Zb6-NCLm820-hYQhDpS15UQ6ofGGJ5BnQ7cxc3c4Pg8&insecure=0&host=Spectrally-timablesn-ibis-kepler.global.ssl.fastly.net&type=ws&allowInsecure=0&sni=play.google.com#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
-vless://785f86f0-0de3-44cb-abc9-0450947214fe@199.232.237.79:443?pcs=cd6e838b9bfe31cab8b3d5c858b0d6223fe84ece236c1fdb281be93c302e1e6e&path=%2F&security=tls&encryption=mlkem768x25519plus.native.0rtt.Zb6-NCLm820-hYQhDpS15UQ6ofGGJ5BnQ7cxc3c4Pg8&insecure=0&host=Spectrally-timablesn-ibis-kepler.global.ssl.fastly.net&fp=chrome&type=ws&allowInsecure=0&sni=play.google.com#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
 hysteria2://Telegram:vpnjey@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@prrofile_purple
 hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#%40prrofile_purple%20%7C%20ViP%20%E2%9A%A1
 hysteria2://Telegram@179.61.138.145:443?insecure=0&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#
 hysteria2://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.143.105:443?fp=firefox&sni=se-reserv.alderfield.apruxdomain.xyz#@V2ray_Collector
 hysteria2://ac2079f1-483e-42f1-93ae-4bc05e2937cc@31.59.74.181:30443?sni=static60.klangdepot.bid#@V2ray_Collector
-hysteria2://ae35dcfe-cc95-4f17-bcf6-e402a36fc3af@79.98.37.253:8443?sni=vpn-rating.space&obfs=salamander&obfs-password=8be36a5c88bb383fc519239c2bb92bba#%F0%9F%87%AA%F0%9F%87%AA253746%20%7C%20%E2%9A%A1%EF%B8%8FTelegram%20%3D%20t.me/S...
 hysteria2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@5.175.249.174:35000?security=tls&obfs=salamander&obfs-password=@JavidnamanIran-Javid-SHAH-KingRezaPahlavi&insecure=0&sni=api.kermanshahi.org#@KAFING_2
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?insecure=0&sni=la.freeguard.org#%40OutlineReleasedKey%20%234
 hysteria2://b652305a-0c63-4527-8cb3-0ea582076124@103.97.91.17:2443?security=tls&insecure=0&sni=la.freeguard.org#@OutlineReleasedKey
@@ -141,6 +131,8 @@ hysteria2://lvu_3390f238bef4e3058ac47c87473755cf_07cd5acf7265adf5c1210040ca46fac
 hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443?insecure=0&sni=hy2.aspidnet.xyz&obfs=salamander&obfs-password=rG07s3COMIEvdnQipRyWzx_H_2xygNC3#%40confiig_hub%20%231
 hysteria2://p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR@130.49.161.70:443?security=tls&obfs=salamander&obfs-password=rG07s3COMIEvdnQipRyWzx_H_2xygNC3&insecure=0&sni=hy2.aspidnet.xyz#@confiig_hub
 hysteria2://self%3Ax6uDCwbYrdqPUcmotDvuGXOi@vps.wannian.fun:8444?sni=vps.wannian.fun#@V2ray_Collector
+hysteria2://vpnjeY@179.61.138.145:36264?security=tls&obfs=salamander&obfs-password=Telegram@vpnjey&insecure=0&sni=de2.jey.cc.cd#@ConfigV2RayNG
+hy2://5wnfo81jw35128k0@31.76.27.151:48295?sni=31.76.27.151&obfs=salamander&obfs-password=141bykif4148rtll#254032
 hy2://71b0bd15-a03a-481e-a52d-74042c8db157@103.88.241.133:8443/?sni=slopllex.app#%40nekopingbot_7334
 hy2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@206.71.158.40:35000/?sni=api.kermanshahi.org&obfs=salamander&obfs-password=%40JavidnamanIran-Javid-SHAH-KingRezaPahlavi#HP71%20%285%29
 hy2://b4bd0613-ff7c-4f2f-954d-185915e6ddad@206.71.158.41:35000/?sni=api.kermanshahi.org&obfs=salamander&obfs-password=%40JavidnamanIran-Javid-SHAH-KingRezaPahlavi#HP71%20%284%29
@@ -1343,6 +1335,7 @@ trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@cmcc.877774.xyz:443/?type=ws&path=
 trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@ct.877774.xyz:443/?type=ws&path=%2Fproxyip%3D210.61.97.241%3A81&security=tls&sni=cm3-bpg.filegear-sg.me#%F0%9F%8F%81RELAY-172.64.229.174-0586
 trojan://22367c45-f6c4-4ca8-8d52-d9787d7bbe91@mfa.gov.ua:2096/?type=ws&path=%2Fproxyip%3D210.61.97.241%3A81&security=tls&sni=cm3-bpg.filegear-sg.me#%F0%9F%8F%81RELAY-172.64.149.209-0587
 trojan://223c2f69-6b95-4555-9f68-14b14d72b7ea@220.130.58.136:35501/?type=tcp&security=tls&sni=green2.cdntencentmusic.com#%F0%9F%87%B9%F0%9F%87%BCTW-220.130.58.136-0428
+trojan://22705007-a023-4356-a056-19b2817e44f8@begof-qua3.shsshbssvsb.workers.dev:443?path=%2Fstream%2FDEVCOP%2F19b2817e44f8%2Floc-0%3Fed%3D2048&security=tls&insecure=0&host=begof-qua3.shsshbssvsb.workers.dev&fp=safari&type=ws&allowInsecure=0&sni=begof-qua3.shsshbssvsb.workers.dev#RELAY
 trojan://2274c52572e721086f8bd8f88984643c@153.121.65.107:3169/?type=tcp&security=tls&sni=www.nintendogames.net#%F0%9F%87%AF%F0%9F%87%B5JP-153.121.65.107-1165
 trojan://22f86840-bcac-11ee-abea-1239d0255272@chatbuzzteambhm.chatbuzzt7150.workers.dev:443/?type=tcp&security=tls#%F0%9F%87%BD%F0%9F%87%BD%20XX%20%7C%20TROJAN%20%7C%20%40teamvpnpro%20%231
 trojan://23b41d65-d0b2-4a50-f94d-ae187e0bd456@185.146.173.52:8880/?type=httpupgrade&host=splUs.Ir.DigIcYBer.CLIck.&path=%2Fnazan%2Fpedar%2Fsag&security=tls&sni=splUs.Ir.DigIcYBer.CLIck.#%40Hope_Net-join-us-on-Telegram
@@ -1388,10 +1381,6 @@ trojan://2fec7227-9abe-46f2-af18-78302b836c45@104.21.30.167:443/?type=tcp&securi
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#@monix_shop8
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#KR
 trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#Join+Telegram:@Farah_VPN
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#%40ConfigV2RayNG
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#@ConfigV2RayNG
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&insecure=0&headerType=none&type=tcp&allowInsecure=0&sni=43.200.1.210#Join+Telegram:@Farah_VPN
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@43.200.1.210:443?security=tls&sni=43.200.1.210#KR
 trojan://3208e968-b862-4e2e-ad90-2b49e7ce7afb@37.252.5.75:443/?type=tcp&security=tls&sni=joss.gpj1.web.id#%F0%9F%87%AA%F0%9F%87%AAEE-37.252.5.75-1203
 trojan://34a83286-ba4e-4f0a-ac08-77a95469eeaf@172.66.44.101:443/?type=ws&host=pardazesh18.pages.dev&security=tls&sni=pardazesh18.pages.dev#%40Hope_Net-join-us-on-Telegram
 trojan://34c52684-3aee-456d-8e21-fe16d0277e5a@bestcdn1.868863.xyz:2053/?type=ws&path=%2Fagraeabtegrrh&security=tls&sni=17654164551316.796812.xyz#%F0%9F%8F%81RELAY-162.159.36.5-2867
@@ -1661,6 +1650,8 @@ trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@168.138.189.17:28443?security=tls#
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@210.0.158.220:28443?security=tls#%F0%9F%87%AD%F0%9F%87%B0HK-210.0.158.220-3277
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@212.90.123.130:28443?security=tls#%F0%9F%87%BA%F0%9F%87%B8US-212.90.123.130-3168
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.82.253.234:28443?security=tls#%F0%9F%87%A8%F0%9F%87%BECY-45.82.253.234-3394
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.82.253.234:28443?security=tls#[220426]
+trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.82.253.234:28443?security=tls#Join+Telegram:@Farah_VPN
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@45.88.148.234:28443?security=tls#%F0%9F%87%B7%F0%9F%87%BARU-45.88.148.234-3432
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@62.210.254.72:28443?security=tls#%F0%9F%87%AB%F0%9F%87%B7FR-62.210.254.72-3349
 trojan://750a29bf-0a40-437f-b120-38de74ae7eaf@89.163.220.99:28443?security=tls#%F0%9F%87%A9%F0%9F%87%AADE-89.163.220.99-3089
@@ -1743,6 +1734,10 @@ trojan://800eb26c-cd0c-4269-aae7-e63d75de4edd@135.148.148.4:80?security=tls&sni=
 trojan://800eb26c-cd0c-4269-aae7-e63d75de4edd@135.148.148.4:80?security=tls&sni=us3.trojanvh.xyz#%F0%9F%87%BA%F0%9F%87%B8US-135.148.148.4-8171
 trojan://8078dd51-d4d9-4024-89df-50e358a00a54@103.195.236.24:443?security=tls#%F0%9F%87%BB%F0%9F%87%B3VN-103.195.236.24-4074
 trojan://81d93f62-15a2-4994-adb9-0b5d906aac7e@60.72img.xyz:443/?type=tcp&security=tls#%F0%9F%87%A6%F0%9F%87%BAAU-103.224.212.211-0743
+trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#[220411]
+trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#254051
+trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#CN-@VPNine1
+trojan://81f683c3f594588c69c9494526a57f3d@171.15.37.203:59443?sni=ja304.magiclampcloud.cn&type=tcp#Join+Telegram:@Farah_VPN
 trojan://8437d6e8-8492-4ef2-8eb3-0e9ee281882f@greencloudvps.com:443/?type=ws&host=ush9pgjbr1t6mxmbwe.jjjiedian6j4tblb.com&path=%2Fimages&security=tls&sni=ush9pgjbr1t6mxmbwe.jjjiedian6j4tblb.com#%E2%9B%88%EF%B8%8F51%40oneclickvpnkeys
 trojan://84831b86-5c76-4173-bdf1-02fa3ed78a32@104.21.16.1:443/?type=ws&host=eeerrrr.999815.xyz&path=%2FeS3prPmcpzbScA5VUAi1psm38Tz&security=tls&sni=eeERrrR.999815.xYZ#%40V2rayNGVPN
 trojan://84831b86-5c76-4173-bdf1-02fa3ed78a32@104.21.96.1:443/?type=ws&host=eeerrrr.999815.xyz&path=%2FeS3prPmcpzbScA5VUAi1psm38Tz&security=tls&sni=eeERrrR.999815.xYZ#%40V2rayNGVPN
@@ -2132,6 +2127,8 @@ trojan://Aimer@duke.ns.cloudflare.com:443/?type=tcp&security=tls&sni=agepw.amber
 trojan://Aimer@ignacio.ns.cloudflare.com:443/?type=tcp&security=tls&sni=epmf.ambercc.filegear-sg.me#%F0%9F%8F%81RELAY-108.162.195.82-1078
 trojan://Aimer@kip.ns.cloudflare.com:443/?type=ws&host=epml.ambercc.filegear-sg.me&path=%2F%3Fed%3D2560&security=tls&sni=epml.ambercc.filegear-sg.me#%F0%9F%8C%BD66%40oneclickvpnkeys
 trojan://Aimer@lynn.ns.cloudflare.com:443/?type=ws&host=epml.ambercc.filegear-sg.me&path=%2F%3Fed%3D2560&security=tls&sni=epml.ambercc.filegear-sg.me#%F0%9F%8C%BD73%40oneclickvpnkeys
+trojan://Aimer@pranab.ns.cloudflare.com:443/?type=ws&host=epml.ambercc.filegear-sg.me&path=%2F%3Fed%3D2560%26proxyip%3Dts.hpc.tw&security=tls&sni=epml.ambercc.filegear-sg.me&alpn=h3&fp=randomized#%F0%9F%8C%BD87%40oneclickvpnkeys
+trojan://Aimer@sage.ns.cloudflare.com:443/?type=tcp&security=tls&sni=agepn.ambercc.filegear-sg.me#%F0%9F%8F%81RELAY-172.64.35.236-1338
 tuic://2c01eae6-0b6a-11ee-a058-f23c91369f2d:2c01eae6-0b6a-11ee-a058-f23c91369f2d@104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net:443?congestion_control=bbr&udp_relay_mode=native&alpn=h3&sni=104bf23a-tpneo0-tzkd63-1jr1u.sj.gotochinatown.net#@V2ray_Collector
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.124.153:33556?alpn=h3&congestion_control=cubic&servername=quick2.634570.xyz&sni=quick2.634570.xyz&udp_relay_mode=native&udp=true#@V2ray_Collector
 tuic://4aa8b639-21ab-45df-acf3-1b9f9a605e35:alvin9999.com@198.247.124.153:33556?sni=quick2.634570.xyz&congestion_control=cubic&alpn=h3#@V2ray_Collector
